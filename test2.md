@@ -1,0 +1,1 @@
+![圖](https://memeprod.ap-south-1.linodeobjects.com/user-gif-post/1632478783956.gif)
