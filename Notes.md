@@ -15,5 +15,6 @@ JavaScript與[Java](https://zh.wikipedia.org/wiki/Java)在名字或語法上都�
 
 在客戶端，JavaScript在傳統意義上被實作為一種解釋語言，但在最近[[何時？]](https://zh.wikipedia.org/wiki/Wikipedia:%E4%B8%8D%E8%A6%81%E6%A8%A1%E6%A3%B1%E4%B8%A4%E5%8F%AF)，它已經可以被[即時編譯](https://zh.wikipedia.org/wiki/%E5%8D%B3%E6%99%82%E7%B7%A8%E8%AD%AF)（JIT）執行。隨著最新的[HTML5](https://zh.wikipedia.org/wiki/HTML5)和[CSS3](https://zh.wikipedia.org/wiki/CSS3)語言標準的推行它還可用於遊戲、桌面和行動應用程式的開發和在伺服器端網路環境執行 如[Node.js](https://zh.wikipedia.org/wiki/Node.js)。
 # 學習資源
-1.菜鳥教程(https://www.runoob.com/)<br/>
-2.W3schools(https://www.w3schools.com/)<br/>
+1.[菜鳥教程](https://www.runoob.com/)<br/>
+2.[W3schools](https://www.w3schools.com/)<br/>
+3.[陳鍾誠教授的個人網站](https://kinmen6.com/root/%E9%99%B3%E9%8D%BE%E8%AA%A0/)
