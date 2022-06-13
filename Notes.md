@@ -14,3 +14,6 @@ JavaScript（通常縮寫為JS）是一種[進階](https://zh.wikipedia.org/wiki
 JavaScript與[Java](https://zh.wikipedia.org/wiki/Java)在名字或語法上都有很多相似性，但這兩門程式語言從設計之初就有很大的不同，JavaScript的語言設計主要受到了[Self](https://zh.wikipedia.org/wiki/Self)（一種原型程式設計語言）和[Scheme](https://zh.wikipedia.org/wiki/Scheme)（一門函式語言程式設計語言）的影響[[9]](https://zh.wikipedia.org/wiki/JavaScript#cite_note-:1-9)。在語法結構上它又與[C語言](https://zh.wikipedia.org/wiki/C%E8%AF%AD%E8%A8%80)有很多相似（例如if條件語句、switch語句、while迴圈、do-while迴圈等）[[10]](https://zh.wikipedia.org/wiki/JavaScript#cite_note-10)。
 
 在客戶端，JavaScript在傳統意義上被實作為一種解釋語言，但在最近[[何時？]](https://zh.wikipedia.org/wiki/Wikipedia:%E4%B8%8D%E8%A6%81%E6%A8%A1%E6%A3%B1%E4%B8%A4%E5%8F%AF)，它已經可以被[即時編譯](https://zh.wikipedia.org/wiki/%E5%8D%B3%E6%99%82%E7%B7%A8%E8%AD%AF)（JIT）執行。隨著最新的[HTML5](https://zh.wikipedia.org/wiki/HTML5)和[CSS3](https://zh.wikipedia.org/wiki/CSS3)語言標準的推行它還可用於遊戲、桌面和行動應用程式的開發和在伺服器端網路環境執行 如[Node.js](https://zh.wikipedia.org/wiki/Node.js)。
+# 學習資源
+1.菜鳥教程(https://www.runoob.com/)<br/>
+2.W3schools(https://www.w3schools.com/)<br/>
