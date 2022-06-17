@@ -106,7 +106,50 @@ th<br/>
     color:顏色;<br/>
 }<br/>
 <hr>
-![box-model](https://www.runoob.com/images/box-model.gif)
-
-
-
+盒子模型<br/>
+盒子模型<br/>
+Margin(外邊距)<br/>
+Border(外框)<br/>
+Padding(內邊距)<br/>
+Content(內容)<br/>
+ex.<br/>
+div {<br/>
+    width: 300px;<br/>
+    border: 25px solid green;<br/>
+    padding: 25px;<br/>
+    margin: 25px;<br/>
+}<br/>
+總寬度:300寬+50左右填充+50左右邊框+50左右邊距<br/>
+<hr>
+邊框<br/>
+none: 無<br/>
+dotted: 一點線邊框<br/>
+dashed: 虛線邊框<br/>
+solid: 實線邊框<br/>
+double: 兩個邊框，與border-width相關<br/>
+groove: 定义3D沟槽边框。效果取决于边框的颜色值<br/>
+ridge: 3D脊邊框<br/>
+inset: 3D嵌入邊框<br/>
+outset: 3D突出邊框<br/>
+<br/>
+邊框寬度<br/>
+1.px,em<br/>
+2.thick,medium,thin<br/>
+ex.<br/>
+p.one<br/>
+{<br/>
+    border-style:solid;<br/>
+    border-width:5px;<br/>
+}<br/>
+p.two<br/>
+{<br/>
+    border-style:solid;<br/>
+    border-width:medium;<br/>
+}<br/>
+<br/>
+邊框顏色<br/>
+border-style:solid;<br/>
+border-color:red;<br/>
+border-color:#98bf21;<br/>
+*兩個同時要有<br/>
+<br/>
