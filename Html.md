@@ -1,4 +1,4 @@
-範例
+範例:
 <!DOCTYPE html>
 <html>
 <head>
@@ -16,9 +16,15 @@
 超連結:&lt;a herf="連結"><br/>
 圖像:&lt;img scr="" width="" height=""/><br/>
 <hr>
-屬性:class,id,style,title
+屬性:<br/>
+class,id,style,title
 <hr>
-文本格式化:1.&lt;b>:粗體2.&lt;em>:強調3.&lt;i>:斜體4.&lt;sub>:下標5.&lt;sup>:上標
+文本格式化:<br/>
+1.&lt;b>:粗體<br>
+2.&lt;em>:強調<br/>
+3.&lt;i>:斜體<br/>
+4.&lt;sub>:下標<br/>
+5.&lt;sup>:上標<br/>
 <hr>
 超連結:<br/>
 target(定義文檔何處顯示)<br/>
