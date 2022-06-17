@@ -153,3 +153,129 @@ border-color:red;<br/>
 border-color:#98bf21;<br/>
 *兩個同時要有<br/>
 <br/>
+邊框單邊<br/>
+border-位置-style:形式;<br/>
+<br/>
+邊框簡寫<br/>
+ex.border:5px solid red;
+<hr>
+輪廓(outline)<br/>
+outline:所有輪廓屬性<br/>
+outline-color:顏色<br/>
+outline-style:樣式<br/>
+outline-width:寬度<br/>
+<hr>
+外邊距(margin)<br/>
+值:auto,length,%<br/>
+<br/>
+單邊<br/>
+ex.margin-邊:值;<br/>
+<br/>
+簡寫<br/>
+margin:值<br/>
+1.上下左右<br/>
+2.上(左右)下<br/>
+3.(上下)(左右)<br/>
+4.(上下左右)<br/>
+<hr>
+*填充(padding)同margin<br/>
+<hr>
+分組,嵌套選擇器<br/>
+分組:h1,h2,p{color:green;}<br/>
+嵌套:p{ },.marked{ },.marked p{ },p.marked{ }<br/>
+<hr>
+尺寸<br/>
+height:元素高度<br/>
+line-height:行高<br/>
+max-height:元素最大高度<br/>
+max-width:元素最大寬度<br/>
+min-height:元素最小高度<br/>
+min-width元素最小寬度<br/>
+width:寬度<br/>
+<hr>
+顯示<br/>
+隱藏 ex.h1.hidden {visibility:hidden;}<br/>
+更改內聯元素和塊元素<br/>
+ex.內聯:li {display:inline;}<br/>
+ex.塊:span {display:block;}<br/>
+<hr>
+定位(position)<br/>
+1.static<br/>
+ex.<br/>
+div.static(默認，不會受到 top, bottom, left, right影響) {<br/>
+    position: static;<br/>
+    border: 3px solid #73AD21;<br/>
+}<br/>
+2.fixed(視窗是滚動的它也不会移動)<br/>
+ex.<br/>
+p.pos_fixed<br/>
+{<br/>
+    position:fixed;<br/>
+    top:30px;<br/>
+    right:5px;<br/>
+}<br/>
+3.relative(相對其正常位置)<br/>
+ex.<br/>
+h2.pos_left<br/>
+{<br/>
+    position:relative;<br/>
+    left:-20px;<br/>
+}<br/>
+4.absolute(绝對定位的元素的位置相對于最近的已定位父元素，如果元素没有已定位的父元素，那麼它的位置相對于<html>)<br/>
+ex.<br/>
+h2<br/>
+{<br/>
+    position:absolute;<br/>
+    left:100px;<br/>
+    top:150px;<br/>
+}<br/>
+5.sticky(基于用户的滚動位置來定位)<br/>
+ex.<br/>
+div.sticky {<br/>
+    position: -webkit-sticky; /* Safari */<br/>
+    position: sticky;<br/>
+    top: 0;<br/>
+    background-color: green;<br/>
+    border: 2px solid #4CAF50;<br/>
+}<br/>
+<br/>
+重疊元素<br/>
+ex.<br/>
+img<br/>
+{<br/>
+    position:absolute;<br/>
+    left:0px;<br/>
+    top:0px;<br/>
+    z-index:-1;<br/>
+}<br/>
+*z-index:-1:最後面<br/>
+*沒z-，越後設置越前後設置越前<br/>
+<hr>
+布局(overflow)<br/>
+1.visible:默認，內容不會被修剪，元素框外<br/>
+2.hidden:會被修剪，其餘內容不可見<br/>
+3.scroll<:會被修剪，滑鼠滾動調看其餘內容br/>
+4.auto:如果會被修剪，滑鼠滾動調看其餘內容<br/>
+5.inherit:父元素繼承<br/>
+<hr>
+浮動(float)<br/>
+ex.img{float:right;}<br/>
+*多個浮動放一起會相鄰<br/>
+*清除 .text_line{clear:both;}<br/>
+<hr>
+元素居中對齊(margin: auto;)<br/>
+文本居中對齊(text-align: center;)<br/>
+圖片居中對齊(margin: auto;)<br/>
+左右對齊(定位)(position: absolute;)<br/>
+左右對齊(float)(float: right;)<br/>
+垂直居中(padding)(padding: 70px 0;)<br/>
+垂直居中(line-height)(line-height: 1.5;display: inline-block;vertical-align: middle;)<br/>
+垂直居中(position 和 transform) (margin: 0;position: absolute;op: 50%;left: 50%;transform: translate(-50%, -50%);)<br/>
+水平和垂直都居中(padding 和 text-align: center)<br/>
+<hr>
+選擇器<br/>
+後代選擇器(以空格     分隔)<br/>
+子元素選擇器(以大於 > 號分隔）<br/>
+相鄰兄弟選擇器（以加號 + 分隔）<br/>
+普通兄弟選擇器（以波浪號 ～ 分隔）<br/>
+
